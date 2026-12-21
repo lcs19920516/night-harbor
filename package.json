@@ -1,0 +1,8 @@
+{
+  "name": "night-harbor",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": { "start": "node main.ts", "serve": "node serve.ts" }
+}
